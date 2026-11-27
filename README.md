@@ -1,46 +1,36 @@
-Hi 👋 My name is Victor Maya
-============================
+<img alt="Victor Maya, desenvolvedor front-end sênior" src="assets/banner.svg" width="100%">
 
-Front-end developer
--------------------
-
-Bachelor of Science and Technology - UFMA
-
-* 🌍  I'm based in Maranhão, Brasil
-* 🖥️  See my portfolio at [http://victormayadev.com](http://victormayadev.com)
-* ✉️  You can contact me at [victor.maya42@gmail.com](mailto:victor.maya42@gmail.com)
-
-
-<a href="https://www.github.com/victormaya" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/victormaya?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-
-### Skills
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="Javascript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="Typescript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" width="36" height="36" alt="NextJs" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a>
-<a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a>
-<a href="https://www.adobe.com/uk/products/xd.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xd-colored-dark.svg" width="36" height="36" alt="XD" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
+<p align="center">
+  <a href="https://victormayadev.com">Portfólio</a> ·
+  <a href="https://www.linkedin.com/in/victor-maya/">LinkedIn</a> ·
+  <a href="mailto:victor.maya42@gmail.com">E-mail</a> ·
+  <a href="https://www.instagram.com/victormaya_">Instagram</a>
 </p>
 
+## Sobre mim
 
-### Socials
+Há mais de 6 anos construo interfaces que as pessoas realmente querem usar, com **React**, **TypeScript** e **Next.js** no centro do stack. Hoje sou Front-end Sênior na **Todos Empreendimentos**.
 
-<p align="left"> <a href="https://www.github.com/victormaya" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" /></a> <a href="http://www.instagram.com/victormaya_" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/victor-maya" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a></p>
+## Experiência
 
-### Badges
+| Período | Empresa | Destaque |
+|---|---|---|
+| ago/2024 – atual | **Todos Empreendimentos** · Front-end Sênior | Projetos críticos de segurança e performance de interfaces |
+| set/2023 – ago/2024 | **ListMe** · Front-end Sênior | Performance e IA para automatizar o cadastro de produtos em uma plataforma de catálogos |
+| dez/2021 – set/2023 | **Samba Digital** · Front-end Pleno | Visita Ambev (agendamento e tour virtual 360°), além de projetos para SEBRAE e outros clientes |
+| 2021 | **USPX / USP** · Front-end | Portal acessível em português, inglês e espanhol |
+| 2020 – 2021 | **UNA-SUS / UFMA** · Front-end | Infográficos interativos e acessíveis para cursos de saúde |
+| out/2020 – out/2021 | **Phoenix App** · Front-end | App em React Native e painel administrativo para escola de inglês |
 
-<b>My GitHub Stats</b>
+🎓 Bacharelado Interdisciplinar em Ciência e Tecnologia, UFMA (2015 – 2019)
 
-<a href="http://www.github.com/victormaya"><img src="https://github-readme-stats.vercel.app/api?username=victormaya&show_icons=true&hide=stars,issues,&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="victormaya's GitHub stats" /></a>
+## Stack
 
-<a href="http://www.github.com/victormaya"><img src="https://github-readme-streak-stats.herokuapp.com/?user=victormaya&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="https://github.com/victormaya" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=victormaya&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+| Área | Tecnologias |
+|---|---|
+| **Base** | TypeScript · React · Next.js |
+| **Estado e dados** | Zustand · TanStack Query |
+| **Interface** | Tailwind CSS · Radix UI · shadcn/ui · Figma |
+| **Qualidade** | Vitest · Playwright · ESLint · Prettier |
+| **Build e entrega** | Vite · Webpack · Turborepo · GitHub Actions · Docker · Vercel |
+| **IA** | Vercel AI SDK |
